@@ -1,0 +1,7 @@
+{
+  "name": "Healthify",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
